@@ -11,10 +11,8 @@
 ## 1. Identificação do projeto e da equipe
 
 - **Nome do projeto:** Espaço Mente e Corpo — Sistema de Gestão e Agendamento da Clínica Integrada.
-- **Instituição/turma:** preencher conforme a identificação oficial da disciplina.
-- **Repositório GitHub:** inserir a URL definitiva do repositório da equipe.
-- **Versão do produto considerada nesta especificação:** sistema web Django v2; aplicativo Flutter mantido como demonstração acadêmica independente.
-
+- **Repositório GitHub:** https://github.com/isabele-eduarda/Qualidade-de-software/tree/docs/requisitos-engenharia-qualidade
+- **Versão do produto considerada nesta especificação:** sistema web Django
 ### 1.1 Integrantes
 
 - Clécio Almeida
