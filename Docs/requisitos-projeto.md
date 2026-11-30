@@ -26,8 +26,6 @@
 - João Braga Salgado
 - Juliane Andrade da Silva
 
-> A equipe deve confirmar a grafia oficial dos nomes e completar a turma e a instituição antes da entrega.
-
 ### 1.2 Visão do problema
 
 A clínica Espaço Mente e Corpo utiliza ou utilizava registros físicos, planilhas extensas e processos descentralizados para controlar pacientes, profissionais e agendamentos. Esse cenário dificulta localizar informações, manter cadastros consistentes, visualizar a disponibilidade dos profissionais e acompanhar o histórico de atendimentos. A recepção e os profissionais são os principais usuários operacionais afetados, enquanto a administração necessita de informações confiáveis para acompanhar a operação.
@@ -872,30 +870,4 @@ O DER final deve ser gerado a partir dos models/migrações da branch que será 
 
 ---
 
-## 16. Histórico de revisão
 
-| Versão | Data | Alteração |
-|---|---|---|
-| 1.0 | 23/09/2026 | Especificação inicial: visão do problema, stakeholders, RF/RNF, histórias, critérios, MoSCoW e rastreabilidade inicial. |
-| 2.0 | 30/11/2026 | Revisão de escopo e requisitos com as decisões posteriores da clínica e inspeção do snapshot Django v2; inclusão de estados de implementação, lacunas, arquitetura real, regras, Flutter demonstrativo separado, matriz e testes propostos. |
-
----
-
-## 17. Aprovação e validação
-
-Antes de considerar esta especificação aprovada, a equipe deverá:
-
-- validar os requisitos e prioridades internamente;
-- confirmar com a clínica endereço, especialidades, duração de atendimento, salas, modalidade e regras de agenda;
-- definir se dashboard, remarcação e autoagendamento entram no escopo desta entrega;
-- revisar os pontos de autorização e segurança identificados na seção 12;
-- conferir se o backend Django, suas migrações e o README estão na branch pública/privada submetida;
-- executar e documentar os casos de teste.
-
-| Responsável | Papel | Aprovação | Data |
-|---|---|---|---|
-| Representante da equipe | Equipe de desenvolvimento | Pendente | — |
-| Representante da clínica | Stakeholder/validação de negócio | Pendente | — |
-| Docente/orientador (se aplicável) | Validação acadêmica | Pendente | — |
-
-**Fim da especificação.**
