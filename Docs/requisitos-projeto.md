@@ -6,8 +6,6 @@
 - **Status do documento:** versão de trabalho para validação da equipe e da clínica
 - **Documento anterior:** `Docs/requisitos-projeto.md` (versão 1.0, 23/09/2026)
 
-> **Nota de rastreabilidade:** esta revisão preserva a visão, os stakeholders, as histórias e os requisitos da primeira versão, mas atualiza o escopo com as decisões posteriores da equipe e com a inspeção do pacote Django v2 usado como referência na publicação. Os estados de implementação descritos abaixo se referem a esse snapshot do código (`clinic/` e `core/`), e não substituem uma conferência final da branch que será entregue no GitHub. Um requisito marcado como implementado ainda precisa ter sua evidência de teste anexada antes de ser considerado validado.
-
 ---
 
 ## 1. Identificação do projeto e da equipe
