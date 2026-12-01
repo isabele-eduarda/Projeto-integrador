@@ -1,16 +1,16 @@
 #  Desempenho CT-RNF-02
 
 ### Teste 1 (Exploração completa do app)
-![Primeiro teste de desempenho](./imagens-Evidencias\metrica-desempenho-01.png)
+![Primeiro teste de desempenho](./imagens-Evidencias/metrica-desempenho-01.png)
 
 ### Teste 2 (Exploração completa do app)
-![Segundo teste de desempenho](./imagens-Evidencias\metrica-desempenho-02.png)
+![Segundo teste de desempenho](./imagens-Evidencias/metrica-desempenho-02.png)
 
 ### Teste 3 (Exploração completa do app)
-![Segundo teste de desempenho](./imagens-Evidencias\metrica-desempenho-03.png)
+![Segundo teste de desempenho](./imagens-Evidencias/metrica-desempenho-03.png)
 
 ### Teste 4 (Navegação entre telas)
-![Segundo teste de desempenho](./imagens-Evidencias\metrica-desempenho-04.png)
+![Segundo teste de desempenho](./imagens-Evidencias/metrica-desempenho-04.png)
 
 #### INP — Interaction to Next Paint: Média de 528 ms
 
