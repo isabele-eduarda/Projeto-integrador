@@ -81,22 +81,79 @@ class StatusChip extends StatelessWidget {
 }
 
 class MetricCard extends StatelessWidget {
-  const MetricCard({super.key, required this.label, required this.value, required this.icon, this.tint = ClinicTheme.greenLight});
+  const MetricCard({
+    super.key,
+    required this.label,
+    required this.value,
+    required this.icon,
+    this.tint = ClinicTheme.greenLight,
+  });
+
   final String label;
   final String value;
   final IconData icon;
   final Color tint;
+
   @override
-  Widget build(BuildContext context) => Card(
-        child: Padding(
-          padding: const EdgeInsets.all(15),
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Container(width: 36, height: 36, decoration: BoxDecoration(color: tint.withValues(alpha:0.16), borderRadius: BorderRadius.circular(11)), child: Icon(icon, color: tint, size: 19)),
-            const SizedBox(height: 14),
-            Text(value, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w800)),
-            const SizedBox(height: 3),
-            Text(label, style: const TextStyle(color: ClinicTheme.muted, fontSize: 11)),
-          ]),
-        ),
-      );
+  Widget build(BuildContext context) {
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final compact = constraints.maxWidth < 190;
+
+          final iconSize = compact ? 34.0 : 40.0;
+          final padding = compact ? 11.0 : 15.0;
+          final spacing = compact ? 7.0 : 10.0;
+
+          return Padding(
+            padding: EdgeInsets.all(padding),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Container(
+                  width: iconSize,
+                  height: iconSize,
+                  decoration: BoxDecoration(
+                    color: tint.withValues(alpha: 0.16),
+                    borderRadius: BorderRadius.circular(11),
+                  ),
+                  child: Icon(
+                    icon,
+                    color: tint,
+                    size: compact ? 18 : 21,
+                  ),
+                ),
+                SizedBox(height: spacing),
+                Text(
+                  value,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontSize: compact ? 23 : 26,
+                    fontWeight: FontWeight.w800,
+                    height: 1.0,
+                  ),
+                ),
+                const SizedBox(height: 3),
+                Text(
+                  label,
+                  maxLines: 2,
+                  softWrap: true,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    color: ClinicTheme.muted,
+                    fontSize: compact ? 10.5 : 12,
+                    height: 1.15,
+                  ),
+                ),
+              ],
+            ),
+          );
+        },
+      ),
+    );
+  }
 }
