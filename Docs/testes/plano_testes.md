@@ -148,7 +148,7 @@ Smartphone	375 × 812
 | RNF-01 | Disponibilidade (%) | Monitoramento do funcionamento mensal. |
 | RNF-02 | Tempo de resposta (segundos)	| Medição das operações e carregamento das telas. | 
 | RNF-03 | Taxa de conformidade das permissões (%) | Verificação dos acessos por perfil. |
-| RNF-04 | Taxa de conclusão das tarefas (%) |	Avaliação com usuários. |
+| RNF-04 | Taxa de conclusão das tarefas (80%) |	Avaliação com usuários. |
 | RNF-05 | Quantidade de registros inválidos |	Verificação da persistência dos dados. |
 | RNF-06 | Percentual de documentação (99%) | Checklist documental. |
 | RNF-07 | Percentual de telas responsivas (95%)	| Avaliação em  diferentes resoluções. |
