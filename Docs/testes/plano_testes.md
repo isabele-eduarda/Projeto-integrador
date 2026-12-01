@@ -48,10 +48,10 @@ Os testes serão realizados durante o desenvolvimento, utilizando o ambiente loc
 | Requisito	| RNF-02 |
 | Objetivo	| Verificar se o aplicativo apresenta desempenho adequado durante sua utilização. |
 | Procedimento	| Executar as principais funcionalidades, medir o tempo de carregamento das telas e observar o comportamento durante operações de cadastro, consulta e atualização de dados. |
-| Ferramenta | Flutter DevTools e Flutter Test. |
+| Ferramenta | Devtools |
 | Métrica | Tempo de carregamento, tempo de execução das operações e desempenho da renderização. |
 | Critério de aprovação	| Os tempos medidos devem respeitar os limites estabelecidos para o sistema, sem travamentos que comprometam a utilização. |
-| Evidência |	Relatórios do Flutter DevTools e registros dos tempos medidos. | 
+| Evidência |	Relatórios do DevTools e registros dos tempos medidos. | 
 
 ### CT-RNF-03 — Segurança
 
@@ -84,10 +84,10 @@ Os testes serão realizados durante o desenvolvimento, utilizando o ambiente loc
 | Requisito	| RNF-05 |
 | Objetivo	| Garantir que o aplicativo impeça o armazenamento de consultas com informações obrigatórias ausentes ou inválidas. |
 | Procedimento	| Realizar testes de agendamento utilizando dados incompletos e inválidos, verificando as validações dos formulários e as restrições da camada de persistência. |
-| Ferramenta |	Flutter Test e testes de integração. |
+| Ferramenta |	Teste manual |
 | Métrica | Quantidade de registros inválidos armazenados. | 
 | Critério de aprovação	| Nenhuma consulta sem paciente, profissional, data ou horário válido poderá ser armazenada. |
-| Evidência |	Relatórios de testes automatizados, capturas das mensagens de validação e registros do banco de dados. |
+| Evidência |	Relatórios de testes, capturas das mensagens de validação e registros |
 
 Cenários de teste:
 
@@ -134,10 +134,10 @@ Smartphone	375 × 812
 | ID do teste |	Resultado obtido |	Status | Evidência |
 | --- | --- | --- | --- |
 | CT-RNF-01 | A preencher |	Pendente | — |
-| CT-RNF-02 | A preencher | Pendente | — |
+| CT-RNF-02 | O tempo de carregamento dos elementos e o tempo de resposta a uma ação do usuário estão péssimas | Concluída | ./RNF-02-Evidencia.md |
 | CT-RNF-03 | A preencher | Pendente | — | 
-| CT-RNF-04	| A preencher | Pendente | — |
-| CT-RNF-05	| A preencher |	Pendente | — |
+| CT-RNF-04	| A usabilidade está boa, porém ainda há pontos a melhorar | Concluído | ./RNF-04-Evidencia.md |
+| CT-RNF-05	| O sistema possui validações de integridade em diferentes funcionalidades, principalmente nos campos considerados essenciais para o agendamento de consultas e criação de registros clínicos. Mas ainda há limitações no cadastro de pacientes, especialmente em relação à validação dos formatos dos dados informados.| Concluído | ./CT-RNF-05-Evidencia.md |
 | CT-RNF-06	| 98% da documentação preenche os critérios, menos  a parte de Orientações para manutenção e evolução do sistema. |	Concluído | ./CT-RNF-07-Evidencia.md |
 | CT-RNF-07	| 95% das telas possuem possuem layout adequado, menos a tela de inicio na versão desktop que apresenta os cards de dashboard excessivamente grandes ocupando a tela inteira |	Concluído | pasta imagens-Evidencias/inicio-web.jpeg |
 
@@ -145,10 +145,10 @@ Smartphone	375 × 812
 
 | Requisito	| Métrica |	Forma de avaliação |
 | --- | --- | --- |
-| RNF-01 | Disponibilidade (%) | Monitoramento do funcionamento mensal. |
-| RNF-02 | Tempo de resposta (segundos)	| Medição das operações e carregamento das telas. | 
-| RNF-03 | Taxa de conformidade das permissões (%) | Verificação dos acessos por perfil. |
+| RNF-01 | Disponibilidade (≥ 99% ao mês) | Monitoramento do funcionamento mensal. |
+| RNF-02 | Tempo de resposta (≤ 2 s)	| Medição das operações e carregamento das telas. | 
+| RNF-03 | Taxa de conformidade das permissões (100%) | Verificação dos acessos por perfil. |
 | RNF-04 | Taxa de conclusão das tarefas (80%) |	Avaliação com usuários. |
-| RNF-05 | Quantidade de registros inválidos |	Verificação da persistência dos dados. |
+| RNF-05 | Quantidade de registros inválidos (0)|	Verificação da persistência dos dados. |
 | RNF-06 | Percentual de documentação (99%) | Checklist documental. |
 | RNF-07 | Percentual de telas responsivas (95%)	| Avaliação em  diferentes resoluções. |

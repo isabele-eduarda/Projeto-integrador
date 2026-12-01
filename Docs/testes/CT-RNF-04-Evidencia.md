@@ -13,16 +13,16 @@ Perfil do participante
 
 [] Profissional de saúde (quantidade: )
 
-[] Administrador (quantidade: )
+[] Administrador (quantidade: 2)
 
 [] Outro (quantidade: )
 
 
 1. Você conseguiu realizar o login no aplicativo facilmente?
 
-[] Muito fácil (quantidade: )
+[] Muito fácil (quantidade: 1)
 
-[] Fácil (quantidade: )
+[] Fácil (quantidade: 1)
 
 [] Regular (quantidade: )
 
@@ -35,7 +35,7 @@ Perfil do participante
 
 [] Muito fácil (quantidade: )
 
-[] Fácil (quantidade: )
+[] Fácil (quantidade: 2)
 
 [] Regular (quantidade: )
 
@@ -46,9 +46,9 @@ Perfil do participante
 
 3. Você conseguiu cadastrar um paciente sem dificuldades?
 
-[] Sim, sem dificuldades (quantidade: )
+[] Sim, sem dificuldades (quantidade: 1)
 
-[] Sim, com pequenas dificuldades (quantidade: )
+[] Sim, com pequenas dificuldades (quantidade:1 )
 
 [] Sim, com muitas dificuldades (quantidade: )
 
@@ -59,9 +59,9 @@ Perfil do participante
 
 [] Muito fácil (quantidade: )
 
-[] Fácil (quantidade: )
+[] Fácil (quantidade: 1)
 
-[] Regular (quantidade: )
+[] Regular (quantidade: 1)
 
 [] Difícil (quantidade: )
 
@@ -72,7 +72,7 @@ Perfil do participante
 
 [] Sim, sem dificuldades (quantidade: )
 
-[] Sim, com pequenas dificuldades (quantidade: )
+[] Sim, com pequenas dificuldades (quantidade: 2)
 
 [] Sim, com muitas dificuldades (quantidade: )
 
@@ -83,9 +83,9 @@ Perfil do participante
 
 [] Muito fácil (quantidade: )
 
-[] Fácil (quantidade: )
+[] Fácil (quantidade: 1)
 
-[] Regular (quantidade: )
+[] Regular (quantidade: 1)
 
 [] Difícil (quantidade: )
 
@@ -96,9 +96,9 @@ Perfil do participante
 
 [] Sim, totalmente (quantidade: )
 
-[] Na maioria das vezes (quantidade: )
+[] Na maioria das vezes (quantidade: 1)
 
-[] Parcialmente (quantidade: )
+[] Parcialmente (quantidade: 1)
 
 [] Não (quantidade: )
 
@@ -107,7 +107,7 @@ Perfil do participante
 
 [] Não encontrei dificuldades (quantidade: )
 
-[] Poucas dificuldades (quantidade: )
+[] Poucas dificuldades (quantidade: 2)
 
 [] Várias dificuldades (quantidade: )
 
@@ -118,7 +118,7 @@ Perfil do participante
 
 [] Muito boa (quantidade: )
 
-[] Boa (quantidade: )
+[] Boa (quantidade: 2)
 
 [] Regular (quantidade: )
 
@@ -131,7 +131,7 @@ Perfil do participante
 
 [] Muito fácil (quantidade: )
 
-[] Fácil (quantidade: )
+[] Fácil (quantidade: 2)
 
 [] Regular (quantidade: )
 
@@ -142,9 +142,10 @@ Perfil do participante
 
 | Participante | Login |Cadastro de paciente | Agendamento | Visualização da agenda | Erros observados |
 | --- | --- | --- | --- | --- | --- |
-| P01 |	Concluído | Concluído | Concluído |	Concluído |	0 |
-| P02 | Concluído |	Concluído |	Concluído | Concluído |	1 |
-|P03 |	Concluído |	Não concluído |	Concluído | Concluído |	2 |
+| P01 |	Concluído | Concluído | Concluído |	Concluído |	2 |
+| P02 | Concluído |	Concluído |	Concluído | Concluído |	0 |
+
 
 1. Taxa de conclusão das tarefas
-TC = (Tarefas concluídas/ Total de tarefas) X 100
+TC = (4/4) X 100 
+TC = 100%
