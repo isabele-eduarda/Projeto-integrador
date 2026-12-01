@@ -1,20 +1,10 @@
 ## 1. Plano de testes
 ### 1.1 Objetivo
-O plano de testes tem como objetivo verificar se o sistema de gerenciamento da clínica atende aos requisitos funcionais e não funcionais estabelecidos, garantindo seu correto funcionamento, segurança, desempenho, integridade dos dados, usabilidade, manutenibilidade e adaptação a diferentes dispositivos.
+O plano de testes tem como objetivo verificar se o sistema de gerenciamento da clínica atende aos requisitos não funcionais estabelecidos, garantindo seu correto funcionamento, segurança, desempenho, integridade dos dados, usabilidade, manutenibilidade e adaptação a diferentes dispositivos.
 
 Os testes serão realizados durante o desenvolvimento, utilizando o ambiente local do Flutter, sem a necessidade de disponibilização prévia do sistema em produção.
-### 1.2 Escopo dos testes
 
-Serão contempladas as seguintes funcionalidades:
-- Cadastro e gerenciamento de pacientes;
-- Agendamento, cancelamento e remarcação de consultas;
-- Visualização da agenda de atendimentos;
-- Gerenciamento de usuários e perfis;
-- Gerenciamento de especialidades;
-- Controle de permissões de acesso;
-- Visualização de indicadores e informações administrativas.
-
-### 1.3 Ambiente de testes
+### 1.2 Ambiente de testes
 | Item	| Descrição |
 | ---   | --- | 
 | Framework |	Flutter |
