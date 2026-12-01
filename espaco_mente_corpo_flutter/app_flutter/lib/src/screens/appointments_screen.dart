@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:intl/intl.dart';
 import '../services/api_client.dart';
 import '../theme.dart';
@@ -53,7 +53,7 @@ class _AppointmentCard extends StatelessWidget {
     final status = item['status']?.toString() ?? 'scheduled';
     final terminal = ['completed','cancelled','no_show'].contains(status);
     return Card(margin: const EdgeInsets.only(bottom: 10), child: Padding(padding: const EdgeInsets.all(14), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-      Row(children: [Container(padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 8), decoration: BoxDecoration(color: ClinicTheme.green.withOpacity(.23), borderRadius: BorderRadius.circular(10)), child: Text((item['start_time'] ?? '--:--').toString().substring(0,5), style: const TextStyle(fontWeight: FontWeight.w800, color: Color(0xFFB9D8C4)))), const SizedBox(width: 10), Expanded(child: Text(item['patient_name']?.toString() ?? 'Paciente', style: const TextStyle(fontWeight: FontWeight.w800))), StatusChip(status)]),
+      Row(children: [Container(padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 8), decoration: BoxDecoration(color: ClinicTheme.green.withValues(alpha: 0.23), borderRadius: BorderRadius.circular(10)), child: Text((item['start_time'] ?? '--:--').toString().substring(0,5), style: const TextStyle(fontWeight: FontWeight.w800, color: Color(0xFFB9D8C4)))), const SizedBox(width: 10), Expanded(child: Text(item['patient_name']?.toString() ?? 'Paciente', style: const TextStyle(fontWeight: FontWeight.w800))), StatusChip(status)]),
       const SizedBox(height: 10),
       Text('${item['professional_name'] ?? ''} · ${item['specialty_name'] ?? ''}', style: const TextStyle(color: ClinicTheme.muted, fontSize: 11)),
       const SizedBox(height: 3),

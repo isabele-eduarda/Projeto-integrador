@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../services/api_client.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -53,7 +53,7 @@ class _PatientCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 9), child: ListTile(
     onTap: onTap,
-    leading: CircleAvatar(backgroundColor: ClinicTheme.green.withOpacity(.3), child: Text((patient['full_name']?.toString().isNotEmpty ?? false) ? patient['full_name'].toString().substring(0, 1).toUpperCase() : '?', style: const TextStyle(color: Color(0xFFB9D8C4), fontWeight: FontWeight.w800))),
+    leading: CircleAvatar(backgroundColor: ClinicTheme.green.withValues(alpha: 0.3), child: Text((patient['full_name']?.toString().isNotEmpty ?? false) ? patient['full_name'].toString().substring(0, 1).toUpperCase() : '?', style: const TextStyle(color: Color(0xFFB9D8C4), fontWeight: FontWeight.w800))),
     title: Text(patient['full_name']?.toString() ?? '', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700)),
     subtitle: Text('${patient['phone'] ?? 'Sem telefone'} · ${patient['age'] == null ? 'Idade não informada' : '${patient['age']} anos'}', style: const TextStyle(color: ClinicTheme.muted, fontSize: 11)),
     trailing: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [StatusChip(patient['status']?.toString() ?? 'active'), const SizedBox(height: 5), const Icon(Icons.chevron_right, size: 17, color: ClinicTheme.muted)]),

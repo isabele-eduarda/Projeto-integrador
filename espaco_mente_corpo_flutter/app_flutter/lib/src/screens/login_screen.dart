@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../services/api_client.dart';
 import '../theme.dart';
 
@@ -59,7 +59,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           width: double.infinity,
                           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
                           decoration: BoxDecoration(
-                            color: const Color(0xFF315F4B).withValues(alpha: .22),
+                            color: const Color(0xFF315F4B).withValues(alpha: 0.22),
                             borderRadius: BorderRadius.circular(12),
                             border: Border.all(color: ClinicTheme.border),
                           ),

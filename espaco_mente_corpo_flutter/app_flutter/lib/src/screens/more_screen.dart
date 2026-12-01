@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../services/api_client.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -16,7 +16,7 @@ class _MoreScreenState extends State<MoreScreen>{
   Future<void> _loadAdmin() async {setState(()=>_loading=true);try{_overview=Map<String,dynamic>.from(await ApiClient.get('admin/overview/') as Map);_error=null;}catch(e){_error=e.toString();}if(mounted)setState(()=>_loading=false);}
   @override
   Widget build(BuildContext context)=>ListView(padding:const EdgeInsets.all(16),children:[
-    Card(child:Padding(padding:const EdgeInsets.all(16),child:Row(children:[const CircleAvatar(radius:25,backgroundColor:ClinicTheme.green,child:Icon(Icons.person,color:Colors.white)),const SizedBox(width:12),Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text(widget.user['name']?.toString()??'Profissional',style:const TextStyle(fontWeight:FontWeight.w800)),Text(widget.user['specialty']?.toString()??'Equipe da clínica',style:const TextStyle(color:ClinicTheme.muted,fontSize:11))])),Container(padding:const EdgeInsets.symmetric(horizontal:9,vertical:5),decoration:BoxDecoration(color:ClinicTheme.green.withOpacity(.22),borderRadius:BorderRadius.circular(30)),child:Text(_admin?'Administrador':'Básico',style:const TextStyle(fontSize:10,color:Color(0xFFB9D8C4),fontWeight:FontWeight.w700)))]))),
+    Card(child:Padding(padding:const EdgeInsets.all(16),child:Row(children:[const CircleAvatar(radius:25,backgroundColor:ClinicTheme.green,child:Icon(Icons.person,color:Colors.white)),const SizedBox(width:12),Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text(widget.user['name']?.toString()??'Profissional',style:const TextStyle(fontWeight:FontWeight.w800)),Text(widget.user['specialty']?.toString()??'Equipe da clínica',style:const TextStyle(color:ClinicTheme.muted,fontSize:11))])),Container(padding:const EdgeInsets.symmetric(horizontal:9,vertical:5),decoration:BoxDecoration(color:ClinicTheme.green.withValues(alpha:0.22),borderRadius:BorderRadius.circular(30)),child:Text(_admin?'Administrador':'Básico',style:const TextStyle(fontSize:10,color:Color(0xFFB9D8C4),fontWeight:FontWeight.w700)))]))),
     const SizedBox(height:14),
     Card(child:Padding(padding:const EdgeInsets.all(14),child:Row(crossAxisAlignment:CrossAxisAlignment.start,children:[const Icon(Icons.offline_bolt_outlined,color:Color(0xFFB9D8C4)),const SizedBox(width:10),const Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text('Demonstração local',style:TextStyle(fontWeight:FontWeight.w800)),SizedBox(height:4),Text('Este aplicativo não se conecta ao sistema oficial da clínica. Os dados são fictícios e ficam salvos somente neste dispositivo.',style:TextStyle(color:ClinicTheme.muted,fontSize:11))]))]))),
     const SizedBox(height:20),const SectionTitle('Ferramentas da clínica'),const SizedBox(height:10),

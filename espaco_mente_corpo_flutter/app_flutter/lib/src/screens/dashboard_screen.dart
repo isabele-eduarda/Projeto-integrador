@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:intl/intl.dart';
 import '../services/api_client.dart';
 import '../theme.dart';
@@ -71,7 +71,7 @@ class _AppointmentPreview extends StatelessWidget {
   Widget build(BuildContext context) => Card(
         margin: const EdgeInsets.only(top: 8),
         child: ListTile(
-          leading: Container(width: 44, height: 44, decoration: BoxDecoration(color: ClinicTheme.green.withOpacity(.2), borderRadius: BorderRadius.circular(13)), child: Center(child: Text((item['start_time'] ?? '--:--').toString().substring(0, 5), style: const TextStyle(fontWeight: FontWeight.w800, color: Color(0xFFB9D8C4), fontSize: 11)))),
+          leading: Container(width: 44, height: 44, decoration: BoxDecoration(color: ClinicTheme.green.withValues(alpha: 0.2), borderRadius: BorderRadius.circular(13)), child: Center(child: Text((item['start_time'] ?? '--:--').toString().substring(0, 5), style: const TextStyle(fontWeight: FontWeight.w800, color: Color(0xFFB9D8C4), fontSize: 11)))),
           title: Text(item['patient_name']?.toString() ?? 'Paciente', style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 13)),
           subtitle: Text('${item['professional_name'] ?? ''} · ${item['specialty_name'] ?? ''}', style: const TextStyle(color: ClinicTheme.muted, fontSize: 10)),
           trailing: StatusChip(item['status']?.toString() ?? 'scheduled'),

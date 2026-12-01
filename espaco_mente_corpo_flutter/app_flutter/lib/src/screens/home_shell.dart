@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../theme.dart';
 import 'dashboard_screen.dart';
 import 'appointments_screen.dart';
@@ -40,7 +40,7 @@ class _HomeShellState extends State<HomeShell> {
             child: Center(
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 6),
-                decoration: BoxDecoration(color: ClinicTheme.green.withValues(alpha: .25), borderRadius: BorderRadius.circular(20), border: Border.all(color: ClinicTheme.border)),
+                decoration: BoxDecoration(color: ClinicTheme.green.withValues(alpha: 0.25), borderRadius: BorderRadius.circular(20), border: Border.all(color: ClinicTheme.border)),
                 child: const Text('DEMO LOCAL', style: TextStyle(fontSize: 9, fontWeight: FontWeight.w800, color: Color(0xFFB9D8C4))),
               ),
             ),

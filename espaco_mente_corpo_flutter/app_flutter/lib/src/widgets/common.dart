@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../theme.dart';
 
 class SectionTitle extends StatelessWidget {
@@ -74,7 +74,7 @@ class StatusChip extends StatelessWidget {
     };
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
-      decoration: BoxDecoration(color: color.withOpacity(.13), borderRadius: BorderRadius.circular(30), border: Border.all(color: color.withOpacity(.35))),
+      decoration: BoxDecoration(color: color.withValues(alpha: 0.13), borderRadius: BorderRadius.circular(30), border: Border.all(color: color.withValues(alpha: 0.35))),
       child: Text(labels[status] ?? status, style: TextStyle(color: color, fontSize: 10, fontWeight: FontWeight.w700)),
     );
   }
@@ -91,7 +91,7 @@ class MetricCard extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.all(15),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Container(width: 36, height: 36, decoration: BoxDecoration(color: tint.withOpacity(.16), borderRadius: BorderRadius.circular(11)), child: Icon(icon, color: tint, size: 19)),
+            Container(width: 36, height: 36, decoration: BoxDecoration(color: tint.withValues(alpha:0.16), borderRadius: BorderRadius.circular(11)), child: Icon(icon, color: tint, size: 19)),
             const SizedBox(height: 14),
             Text(value, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w800)),
             const SizedBox(height: 3),
