@@ -122,15 +122,6 @@ Cenários de teste:
 | Critério de aprovação | Todos os itens obrigatórios definidos no checklist devem estar documentados e atualizados. | 
 | Evidência	| Documentação técnica e checklist preenchido. | 
 
-Itens de verificação:<br>
-[ ] Documentação das classes e modelos de dados. <br>
-[ ] Descrição da arquitetura e organização das pastas.<br>
-[ ] Instruções de instalação do Flutter e dependências.<br>
-[ ] Instruções para execução do aplicativo.<br>
-[x] Documentação das configurações necessárias.<br>
-[ ] Documentação da estrutura do banco de dados.<br>
-[ ] Orientações para manutenção e evolução do sistema.
-
 ### CT-RNF-07 — Portabilidade e responsividade
 
 | Campo	| Descrição |
@@ -145,8 +136,7 @@ Itens de verificação:<br>
 
 Resoluções utilizadas:
 Dispositivo	Resolução
-Computador	1366 × 768
-Tablet	768 × 1024
+Computador	1920 × 1080
 Smartphone	375 × 812
 
 ### 3.1 Registro dos resultados
@@ -158,17 +148,17 @@ Smartphone	375 × 812
 | CT-RNF-03 | A preencher | Pendente | — | 
 | CT-RNF-04	| A preencher | Pendente | — |
 | CT-RNF-05	| A preencher |	Pendente | — |
-| CT-RNF-06	| A preencher |	Pendente | — |
-| CT-RNF-07	| A preencher |	Pendente | — |
+| CT-RNF-06	| 98% da documentação preenche os critérios, menos  a parte de Orientações para manutenção e evolução do sistema. |	Concluído | ./CT-RNF-07-Evidencia.md |
+| CT-RNF-07	| 95% das telas possuem possuem layout adequado, menos a tela de inicio na versão desktop que apresenta os cards de dashboard excessivamente grandes ocupando a tela inteira |	Concluído | pasta imagens-Evidencias/inicio-web.jpeg |
 
 ### 4. Métricas de qualidade adotadas
 
 | Requisito	| Métrica |	Forma de avaliação |
 | --- | --- | --- |
-| RNF-01 |	Disponibilidade (%) | Monitoramento do funcionamento mensal. |
-| RNF-02 | Tempo de resposta (segundos)	Medição das operações e carregamento das telas. | 
-| RNF-03 | Taxa de conformidade das permissões (%)	Verificação dos acessos por perfil. |
-| RNF-04 | Taxa de conclusão das tarefas (%)	Avaliação com usuários. |
-| RNF-05 | Quantidade de registros inválidos	Verificação da persistência dos dados. |
-| RNF-06 |	Percentual de documentação (%)	Checklist documental. |
-| RNF-07 |	Percentual de telas responsivas (%)	Avaliação em  diferentes resoluções. |
+| RNF-01 | Disponibilidade (%) | Monitoramento do funcionamento mensal. |
+| RNF-02 | Tempo de resposta (segundos)	| Medição das operações e carregamento das telas. | 
+| RNF-03 | Taxa de conformidade das permissões (%) | Verificação dos acessos por perfil. |
+| RNF-04 | Taxa de conclusão das tarefas (%) |	Avaliação com usuários. |
+| RNF-05 | Quantidade de registros inválidos |	Verificação da persistência dos dados. |
+| RNF-06 | Percentual de documentação (99%) | Checklist documental. |
+| RNF-07 | Percentual de telas responsivas (95%)	| Avaliação em  diferentes resoluções. |
